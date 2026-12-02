@@ -3,7 +3,7 @@ code and weights for "Frozen Vision Encoders for Aesthetic Assessment: Results o
 APDDv2 test 0.884 / 0.909 (ensemble), 0.835 / 0.866 (dinov2-b kernel)
 VAB tb1 170/400 with the kernel one
 
-weights in releases. put dinov2-base.onnx and kernel_head.npz next to scorer.py
+weights in releases (also on hf: https://huggingface.co/GiwoongJin/ADELS). put dinov2-base.onnx and kernel_head.npz next to scorer.py
 
 pip install -r requirements.txt
 python scorer.py some.jpg other.png
