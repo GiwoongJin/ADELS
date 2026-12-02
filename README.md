@@ -10,6 +10,7 @@ python scorer.py some.jpg other.png
 python scorer.py --vab test-00000-of-00002.parquet test-00001-of-00002.parquet
 python scorer.py --fit APDDv2-images.zip train.csv
 python reproduce.py --apdd test.csv --vab test-00000-of-00002.parquet test-00001-of-00002.parquet
+python sensitivity.py --images APDDv2-images.zip --train train.csv --valid valid.csv --vab test-00000-of-00002.parquet test-00001-of-00002.parquet   (appendix B grid, slow)
 
 csv files from https://github.com/BestiVictory/APDDv2 , parquet from https://huggingface.co/datasets/BakeLab/Visual-Aesthetic-Benchmark
 ensemble stuff is in apdd_ensemble_bundle.zip (colab paths, sorry)
