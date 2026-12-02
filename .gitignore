@@ -1,0 +1,7 @@
+*.onnx
+*.npz
+*.zip
+*.parquet
+data/
+__pycache__/
+.venv/
