@@ -1,0 +1,75 @@
+{
+  "winner": "four_control",
+  "valid": {
+    "existing": {
+      "srocc": 0.8779082660489622,
+      "plcc": 0.8928782549456388,
+      "single_seeds": [
+        0.873791622750614,
+        0.873034556682809,
+        0.8742324368946932
+      ]
+    },
+    "giant": {
+      "srocc": 0.8769205305282278,
+      "plcc": 0.8925670990982365,
+      "single_seeds": [
+        0.8715061150721893,
+        0.8741297474733644,
+        0.8727228107603711
+      ]
+    },
+    "giant_pe": {
+      "srocc": 0.8823768961875778,
+      "plcc": 0.9006926813725995,
+      "single_seeds": [
+        0.8780371407955485,
+        0.8789140032352152,
+        0.879816019095522
+      ]
+    },
+    "four_control": {
+      "srocc": 0.8859829852910692,
+      "plcc": 0.9043767640666508,
+      "single_seeds": [
+        0.8795975595197687,
+        0.884028963550199,
+        0.8830540522775977
+      ]
+    },
+    "four_rank": {
+      "srocc": 0.8858872209637322,
+      "plcc": 0.9043819231829643,
+      "single_seeds": [
+        0.8807469998623098,
+        0.8835585820582148,
+        0.8825689616712434
+      ]
+    }
+  },
+  "weight_hash": {
+    "existing-42": "c0c226f37fa3f176a6d38b2a330ea4fdbfdf74de4dccd7ad16f28f07ebe24128",
+    "existing-137": "80e5f0c2f5a11fe4a3ad8160531967ff651c138da019fea2b81df0141a3aa971",
+    "existing-4217": "230d70483b2ea9f5eb499ade8183055d7be61fe5219b3c8970689641e2c02d55",
+    "giant-42": "c1c7b69e8b0dcfc3ffde0b1221fac7326b34ade148fda5d4f254c54d718bf2ea",
+    "giant-137": "8d6b4fb00b39f5fdc245252993a932fb937d50f7af077965f6a99083a31e678e",
+    "giant-4217": "df87e49460b60f361d23565ca9b561cac8dd55e3de55d0f2c6154e11dc8e98cc",
+    "giant_pe-42": "7eb6aeeb1523e71914ddb26e0b2b59129362766a17e4bffaf094d9f86f4ec0ca",
+    "giant_pe-137": "7a5a8940fba0440dc30c559ff897985ad2828430122bb3d97a6addb460731b61",
+    "giant_pe-4217": "661ce015c55655a5d0048f96a00b2357e48066246036b694e606c4fd5b337396",
+    "four_control-42": "b2da66c6937ab3f0412321e2d7c6527d797e2d5c43df28957d75be1e305911da",
+    "four_control-137": "185a5a06fc2683e55bd7eb0973210b0cb64cee5e66ba6f8e92a3aba0ac095c33",
+    "four_control-4217": "6625edd0c845a3a410e470c3b283e2beba926ece959771df717b229d82b29dba",
+    "four_rank-42": "4ab48796d16d8113357e11dbc2030f0d936f70a7b4b24507c36c72c1c1675d55",
+    "four_rank-137": "ae39ff42084f55aeee584c8164f60d9f67aab4c2907895b362bdef1513f37f8d",
+    "four_rank-4217": "613632c67d1f7abf448d630c46421598512bc8d2d593202a978f631990bb5686"
+  },
+  "normalization_hash": {
+    "sig": "55881e6494a40c17305ffbfcf41b8d477767823bffaa85ced811aab3c1c70e65",
+    "dino": "dcf7e876bf828a6268d935725afc60c56d8df03a7b6568d6b6104e1f3a0e8bcd",
+    "giant": "1e5328719484ddf4bef46f56ecf3b57cc16193ece1cc70eb88f30235be2cf88b",
+    "pe": "166108795e6271db1a3d2fca89a34c7c8cb9d05ee9f783b192ee19b65cd05117"
+  },
+  "protocol_hash": "854729ff82c5a90f37792dac2e4900b5beb5c9b887678e9ff485ebc505427efe",
+  "test_access": "selection precedes test scoring"
+}

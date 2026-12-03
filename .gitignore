@@ -5,3 +5,11 @@
 data/
 __pycache__/
 .venv/
+
+# ensemble: restored from the release asset or the APDDv2 release, not tracked
+*.pt
+*.npy
+ensemble/cloud/train.csv
+ensemble/cloud/valid.csv
+ensemble/cloud/test.csv
+ensemble/cloud/*/runs/valid_predictions.csv

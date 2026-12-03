@@ -1,0 +1,2 @@
+# files under ensemble/ are checked against recorded SHA-256; keep their bytes unchanged
+ensemble/** -text

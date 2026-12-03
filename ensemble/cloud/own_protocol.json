@@ -1,0 +1,17 @@
+{
+  "primary": "APDDv2 overall SROCC; secondary raw PLCC. Compare with ArtQuant paper 0.871/0.894 and separately its previous same-item replay.",
+  "data": "Official APDDv2 train 8019, valid 1002, test 1002. Only train score, attributes and style supervise fitting. Image-only inference. No ArtQuant predictions, parameters, distributions, descriptions, private scorer or prior supervised heads.",
+  "inputs": "Original RGB and aspect ratio, whole frame within 384 or 448 with neutral letterboxing. Generic pretrained image encoders. Four intermediate depths and 4x4 spatial summaries.",
+  "variants": {
+    "existing": {"keys":["sig","dino"],"ranking":true},
+    "giant": {"keys":["giant"],"ranking":true},
+    "giant_pe": {"keys":["giant","pe"],"ranking":true},
+    "four_control": {"keys":["sig","dino","giant","pe"],"ranking":false},
+    "four_rank": {"keys":["sig","dino","giant","pe"],"ranking":true}
+  },
+  "seeds":[42,137,4217],
+  "epochs":20,
+  "batch":128,
+  "selection": "Within each training run choose the EMA checkpoint with highest validation overall SROCC; ties earlier. Choose one architecture by highest validation SROCC of its three-seed mean predictions, ties listed order. Primary test prediction is this architecture's three-seed mean. Also report its prespecified single seed 42 and all seeds. No ensemble across architectures. Hash weights and freeze architecture before fresh test pass. Test already observed in earlier rounds.",
+  "uncertainty":"5000 image-paired style-stratified bootstrap samples, seed 42. Test all 1002 and prespecified prior clean 920. Report signed primary differences versus earlier own and ArtQuant replay, no checkpoint selection from test."
+}

@@ -1,0 +1,11 @@
+{
+  "n": 24,
+  "max_abs": {
+    "prior": 0.0,
+    "round1": 0.0,
+    "anchor": 0.0,
+    "texture_heads": 0.0,
+    "raw": 0.0,
+    "primary": 0.0
+  }
+}

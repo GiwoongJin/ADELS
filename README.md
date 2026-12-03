@@ -5,7 +5,7 @@
 Code, trained components and per-item predictions for two aesthetic scorers built on frozen vision encoders, evaluated on the APDDv2 test split and the Visual Aesthetic Benchmark (VAB).
 
 - **Kernel scorer**: a frozen DINOv2-B/14 with kernel ridge regression, fitted to the total scores of the 8,019 APDDv2 training images. This is the scorer used on VAB.
-- **Ensemble**: heads trained on features from six frozen encoders, reported on APDDv2.
+- **Ensemble**: heads trained on features from six frozen encoders, reported on APDDv2. Code, protocols and run records are in [`ensemble/`](ensemble/README.md).
 
 The kernel scorer's weights are also on Hugging Face: https://huggingface.co/GiwoongJin/ADELS
 
@@ -89,7 +89,7 @@ python sensitivity.py --images APDDv2-images.zip --train train.csv --valid valid
 
 - APDDv2 CSVs (`train.csv`, `valid.csv`, `test.csv`): [BestiVictory/APDDv2](https://github.com/BestiVictory/APDDv2), `csvfiles/` (rev 41e006b).
 - VAB parquet shards: [BakeLab/Visual-Aesthetic-Benchmark](https://huggingface.co/datasets/BakeLab/Visual-Aesthetic-Benchmark) (rev dbbf96f, gated).
-- Ensemble heads: `apdd_ensemble_bundle.zip` in the release. Its scripts use Colab paths.
+- Ensemble weights, validation files and logs: `apdd_ensemble_bundle.zip` in the v1.0.0 release; `ensemble/README.md` describes how to restore them and check the records.
 
 The benchmark images are distributed by their maintainers under their own licences.
 

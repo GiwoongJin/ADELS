@@ -1,0 +1,11 @@
+{
+  "gpu": "NVIDIA L4",
+  "repo": "timm/convnext_xxlarge.clip_laion2b_soup",
+  "rev": "f25f8c3fd36fa4dc604e47abbd204d815e50a0b9",
+  "files": {
+    "model.safetensors": "e4f10a6a776d0d537699cee7c2e01e0cdbf30760774a07a6e68c99c8f04e62e4",
+    "config.json": "4f685c526553e95d22919a54ebca952a6ff82ed1"
+  },
+  "torch": "2.14.1+cu130",
+  "timm": "1.0.31"
+}

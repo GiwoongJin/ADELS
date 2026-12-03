@@ -1,0 +1,11 @@
+{
+  "round": "Second development round, after first DINOv3 test aggregate was known. First-round results and checkpoints remain fixed.",
+  "input": "Pretrained ConvNeXt-XXlarge CLIP at 384, whole aspect-preserving frame; pool only feature cells within the artwork, using original dimensions. Combine with frozen DINOv3 and image-only prior predictions. No external aesthetic training, labels, text or test-time fitting.",
+  "variants": {"compact":["texture","v3","pe"],"full":["sig","dino","giant","pe","v3","texture"]},
+  "seeds":[42,137,4217],
+  "epochs":20,
+  "weights_new":[0.0625,0.125,0.25,0.375,0.5,0.625,0.75,1.0],
+  "calibration_penalty":[null,8,32,128],
+  "selection": "Retain the first-round locked pre-calibration score as the anchor. Use the identical 5-fold validation selection and raw-Spearman floor. Only proceed to official test if a new candidate preserves first-round validation rank and beats its locked cross-validated PLCC. Pick the highest eligible PLCC. Refit the strictly monotone curve on all validation rows. Publish every scored round; do not select by test labels.",
+  "targets":{"prior_test_srocc":0.8837523030858803,"published_psd_plcc":0.908,"clear_published_rounding":0.9085}
+}

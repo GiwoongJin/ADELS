@@ -1,0 +1,10 @@
+{
+  "n": 24,
+  "max_abs": {
+    "prior": 0.0,
+    "dinov3_heads": 0.0,
+    "raw": 0.0,
+    "primary": 0.0,
+    "control": 0.0
+  }
+}

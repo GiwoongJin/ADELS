@@ -1,0 +1,618 @@
+[
+  {
+    "architecture": "prior_control",
+    "weight": 0.0,
+    "penalty": null,
+    "rank": 0.8859829852910694,
+    "cross_plcc": 0.9043767640666508
+  },
+  {
+    "architecture": "prior_control",
+    "weight": 0.0,
+    "penalty": 8,
+    "rank": 0.8859829852910694,
+    "cross_plcc": 0.9042807353575929
+  },
+  {
+    "architecture": "prior_control",
+    "weight": 0.0,
+    "penalty": 32,
+    "rank": 0.8859829852910694,
+    "cross_plcc": 0.9044637610955545
+  },
+  {
+    "architecture": "prior_control",
+    "weight": 0.0,
+    "penalty": 128,
+    "rank": 0.8859829852910694,
+    "cross_plcc": 0.9043367886970243
+  },
+  {
+    "architecture": "five",
+    "weight": 0.0625,
+    "penalty": null,
+    "rank": 0.8861515495944359,
+    "cross_plcc": 0.9045024189475626
+  },
+  {
+    "architecture": "five",
+    "weight": 0.0625,
+    "penalty": 8,
+    "rank": 0.8861515495944359,
+    "cross_plcc": 0.9044060682862062
+  },
+  {
+    "architecture": "five",
+    "weight": 0.0625,
+    "penalty": 32,
+    "rank": 0.8861515495944359,
+    "cross_plcc": 0.9045857419624452
+  },
+  {
+    "architecture": "five",
+    "weight": 0.0625,
+    "penalty": 128,
+    "rank": 0.8861515495944359,
+    "cross_plcc": 0.9044600570163007
+  },
+  {
+    "architecture": "five",
+    "weight": 0.125,
+    "penalty": null,
+    "rank": 0.8862595774818479,
+    "cross_plcc": 0.9046085215801208
+  },
+  {
+    "architecture": "five",
+    "weight": 0.125,
+    "penalty": 8,
+    "rank": 0.8862595774818479,
+    "cross_plcc": 0.904510419777602
+  },
+  {
+    "architecture": "five",
+    "weight": 0.125,
+    "penalty": 32,
+    "rank": 0.8862595774818479,
+    "cross_plcc": 0.9046869467823179
+  },
+  {
+    "architecture": "five",
+    "weight": 0.125,
+    "penalty": 128,
+    "rank": 0.8862595774818479,
+    "cross_plcc": 0.9045629169405358
+  },
+  {
+    "architecture": "five",
+    "weight": 0.25,
+    "penalty": null,
+    "rank": 0.8860435276717901,
+    "cross_plcc": 0.904761928773741
+  },
+  {
+    "architecture": "five",
+    "weight": 0.25,
+    "penalty": 8,
+    "rank": 0.8860435276717901,
+    "cross_plcc": 0.9046538538322901
+  },
+  {
+    "architecture": "five",
+    "weight": 0.25,
+    "penalty": 32,
+    "rank": 0.8860435276717901,
+    "cross_plcc": 0.9048263310674292
+  },
+  {
+    "architecture": "five",
+    "weight": 0.25,
+    "penalty": 128,
+    "rank": 0.8860435276717901,
+    "cross_plcc": 0.9047071486091435
+  },
+  {
+    "architecture": "five",
+    "weight": 0.375,
+    "penalty": null,
+    "rank": 0.8860467963638724,
+    "cross_plcc": 0.904836740878028
+  },
+  {
+    "architecture": "five",
+    "weight": 0.375,
+    "penalty": 8,
+    "rank": 0.8860467963638724,
+    "cross_plcc": 0.9047099627510211
+  },
+  {
+    "architecture": "five",
+    "weight": 0.375,
+    "penalty": 32,
+    "rank": 0.8860467963638724,
+    "cross_plcc": 0.9048802487763281
+  },
+  {
+    "architecture": "five",
+    "weight": 0.375,
+    "penalty": 128,
+    "rank": 0.8860467963638724,
+    "cross_plcc": 0.9047686813814286
+  },
+  {
+    "architecture": "five",
+    "weight": 0.5,
+    "penalty": null,
+    "rank": 0.8856682305237539,
+    "cross_plcc": 0.9048327741229022
+  },
+  {
+    "architecture": "five",
+    "weight": 0.5,
+    "penalty": 8,
+    "rank": 0.8856682305237539,
+    "cross_plcc": 0.9046771740203627
+  },
+  {
+    "architecture": "five",
+    "weight": 0.5,
+    "penalty": 32,
+    "rank": 0.8856682305237539,
+    "cross_plcc": 0.9048499384742212
+  },
+  {
+    "architecture": "five",
+    "weight": 0.5,
+    "penalty": 128,
+    "rank": 0.8856682305237539,
+    "cross_plcc": 0.9047484752053796
+  },
+  {
+    "architecture": "five",
+    "weight": 0.75,
+    "penalty": null,
+    "rank": 0.8850260637544537,
+    "cross_plcc": 0.9045880765373279
+  },
+  {
+    "architecture": "five",
+    "weight": 0.75,
+    "penalty": 8,
+    "rank": 0.8850260637544537,
+    "cross_plcc": 0.9043647532491216
+  },
+  {
+    "architecture": "five",
+    "weight": 0.75,
+    "penalty": 32,
+    "rank": 0.8850260637544537,
+    "cross_plcc": 0.9045424016638467
+  },
+  {
+    "architecture": "five",
+    "weight": 0.75,
+    "penalty": 128,
+    "rank": 0.8850260637544537,
+    "cross_plcc": 0.9044630686747029
+  },
+  {
+    "architecture": "five",
+    "weight": 1.0,
+    "penalty": null,
+    "rank": 0.884081197011083,
+    "cross_plcc": 0.9040275997387868
+  },
+  {
+    "architecture": "five",
+    "weight": 1.0,
+    "penalty": 8,
+    "rank": 0.884081197011083,
+    "cross_plcc": 0.9037489346890968
+  },
+  {
+    "architecture": "five",
+    "weight": 1.0,
+    "penalty": 32,
+    "rank": 0.884081197011083,
+    "cross_plcc": 0.9039188615246313
+  },
+  {
+    "architecture": "five",
+    "weight": 1.0,
+    "penalty": 128,
+    "rank": 0.884081197011083,
+    "cross_plcc": 0.9038560945942129
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.0625,
+    "penalty": null,
+    "rank": 0.886104248995508,
+    "cross_plcc": 0.9045867174846128
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.0625,
+    "penalty": 8,
+    "rank": 0.886104248995508,
+    "cross_plcc": 0.9045400715786913
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.0625,
+    "penalty": 32,
+    "rank": 0.886104248995508,
+    "cross_plcc": 0.904702211204836
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.0625,
+    "penalty": 128,
+    "rank": 0.886104248995508,
+    "cross_plcc": 0.9045587219431965
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.125,
+    "penalty": null,
+    "rank": 0.8861205029844208,
+    "cross_plcc": 0.9047221236774289
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.125,
+    "penalty": 8,
+    "rank": 0.8861205029844208,
+    "cross_plcc": 0.9047098216826017
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.125,
+    "penalty": 32,
+    "rank": 0.8861205029844208,
+    "cross_plcc": 0.9048583997778024
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.125,
+    "penalty": 128,
+    "rank": 0.8861205029844208,
+    "cross_plcc": 0.9047027278837142
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.25,
+    "penalty": null,
+    "rank": 0.8859998476861727,
+    "cross_plcc": 0.904768531472145
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.25,
+    "penalty": 8,
+    "rank": 0.8859998476861727,
+    "cross_plcc": 0.9048027012676884
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.25,
+    "penalty": 32,
+    "rank": 0.8859998476861727,
+    "cross_plcc": 0.9049357085364121
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.25,
+    "penalty": 128,
+    "rank": 0.8859998476861727,
+    "cross_plcc": 0.9047613614884151
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.375,
+    "penalty": null,
+    "rank": 0.8855698059105248,
+    "cross_plcc": 0.9045150162410535
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.375,
+    "penalty": 8,
+    "rank": 0.8855698059105248,
+    "cross_plcc": 0.904573063737286
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.375,
+    "penalty": 32,
+    "rank": 0.8855698059105248,
+    "cross_plcc": 0.9047006212126425
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.375,
+    "penalty": 128,
+    "rank": 0.8855698059105248,
+    "cross_plcc": 0.9045124942633682
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.5,
+    "penalty": null,
+    "rank": 0.8847258033699116,
+    "cross_plcc": 0.9039614994664361
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.5,
+    "penalty": 8,
+    "rank": 0.8847258033699116,
+    "cross_plcc": 0.9039894468605573
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.5,
+    "penalty": 32,
+    "rank": 0.8847258033699116,
+    "cross_plcc": 0.9041257828787981
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.5,
+    "penalty": 128,
+    "rank": 0.8847258033699116,
+    "cross_plcc": 0.9039426434812639
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.75,
+    "penalty": null,
+    "rank": 0.8822228859146505,
+    "cross_plcc": 0.9019586154546108
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.75,
+    "penalty": 8,
+    "rank": 0.8822228859146505,
+    "cross_plcc": 0.9018948452257389
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.75,
+    "penalty": 32,
+    "rank": 0.8822228859146505,
+    "cross_plcc": 0.9020595082972265
+  },
+  {
+    "architecture": "pair",
+    "weight": 0.75,
+    "penalty": 128,
+    "rank": 0.8822228859146505,
+    "cross_plcc": 0.901896295486465
+  },
+  {
+    "architecture": "pair",
+    "weight": 1.0,
+    "penalty": null,
+    "rank": 0.8787639476025262,
+    "cross_plcc": 0.8987769979891642
+  },
+  {
+    "architecture": "pair",
+    "weight": 1.0,
+    "penalty": 8,
+    "rank": 0.8787639476025262,
+    "cross_plcc": 0.8987577349036978
+  },
+  {
+    "architecture": "pair",
+    "weight": 1.0,
+    "penalty": 32,
+    "rank": 0.8787639476025262,
+    "cross_plcc": 0.8988865733993695
+  },
+  {
+    "architecture": "pair",
+    "weight": 1.0,
+    "penalty": 128,
+    "rank": 0.8787639476025262,
+    "cross_plcc": 0.8986983192116853
+  },
+  {
+    "architecture": "both",
+    "weight": 0.0625,
+    "penalty": null,
+    "rank": 0.8861887041254219,
+    "cross_plcc": 0.9045523208346941
+  },
+  {
+    "architecture": "both",
+    "weight": 0.0625,
+    "penalty": 8,
+    "rank": 0.8861887041254219,
+    "cross_plcc": 0.9044820855965878
+  },
+  {
+    "architecture": "both",
+    "weight": 0.0625,
+    "penalty": 32,
+    "rank": 0.8861887041254219,
+    "cross_plcc": 0.9046525565366027
+  },
+  {
+    "architecture": "both",
+    "weight": 0.0625,
+    "penalty": 128,
+    "rank": 0.8861887041254219,
+    "cross_plcc": 0.9045175507891122
+  },
+  {
+    "architecture": "both",
+    "weight": 0.125,
+    "penalty": null,
+    "rank": 0.8861677737595157,
+    "cross_plcc": 0.9046963699453141
+  },
+  {
+    "architecture": "both",
+    "weight": 0.125,
+    "penalty": 8,
+    "rank": 0.8861677737595157,
+    "cross_plcc": 0.9046475884599142
+  },
+  {
+    "architecture": "both",
+    "weight": 0.125,
+    "penalty": 32,
+    "rank": 0.8861677737595157,
+    "cross_plcc": 0.9048071018984314
+  },
+  {
+    "architecture": "both",
+    "weight": 0.125,
+    "penalty": 128,
+    "rank": 0.8861677737595157,
+    "cross_plcc": 0.9046653461988026
+  },
+  {
+    "architecture": "both",
+    "weight": 0.25,
+    "penalty": null,
+    "rank": 0.8862310658976268,
+    "cross_plcc": 0.9048896356497501
+  },
+  {
+    "architecture": "both",
+    "weight": 0.25,
+    "penalty": 8,
+    "rank": 0.8862310658976268,
+    "cross_plcc": 0.9048673548440699
+  },
+  {
+    "architecture": "both",
+    "weight": 0.25,
+    "penalty": 32,
+    "rank": 0.8862310658976268,
+    "cross_plcc": 0.9050132142405168
+  },
+  {
+    "architecture": "both",
+    "weight": 0.25,
+    "penalty": 128,
+    "rank": 0.8862310658976268,
+    "cross_plcc": 0.9048624614964295
+  },
+  {
+    "architecture": "both",
+    "weight": 0.375,
+    "penalty": null,
+    "rank": 0.8863176504492073,
+    "cross_plcc": 0.9049560405389067
+  },
+  {
+    "architecture": "both",
+    "weight": 0.375,
+    "penalty": 8,
+    "rank": 0.8863176504492073,
+    "cross_plcc": 0.9049550043906863
+  },
+  {
+    "architecture": "both",
+    "weight": 0.375,
+    "penalty": 32,
+    "rank": 0.8863176504492073,
+    "cross_plcc": 0.9050905909947875
+  },
+  {
+    "architecture": "both",
+    "weight": 0.375,
+    "penalty": 128,
+    "rank": 0.8863176504492073,
+    "cross_plcc": 0.9049314637538854
+  },
+  {
+    "architecture": "both",
+    "weight": 0.5,
+    "penalty": null,
+    "rank": 0.88585493368227,
+    "cross_plcc": 0.9048952228007844
+  },
+  {
+    "architecture": "both",
+    "weight": 0.5,
+    "penalty": 8,
+    "rank": 0.88585493368227,
+    "cross_plcc": 0.9049030431264664
+  },
+  {
+    "architecture": "both",
+    "weight": 0.5,
+    "penalty": 32,
+    "rank": 0.88585493368227,
+    "cross_plcc": 0.9050339898856714
+  },
+  {
+    "architecture": "both",
+    "weight": 0.5,
+    "penalty": 128,
+    "rank": 0.88585493368227,
+    "cross_plcc": 0.9048693362211716
+  },
+  {
+    "architecture": "both",
+    "weight": 0.75,
+    "penalty": null,
+    "rank": 0.8847614130263552,
+    "cross_plcc": 0.9043912745510817
+  },
+  {
+    "architecture": "both",
+    "weight": 0.75,
+    "penalty": 8,
+    "rank": 0.8847614130263552,
+    "cross_plcc": 0.9043726948520676
+  },
+  {
+    "architecture": "both",
+    "weight": 0.75,
+    "penalty": 32,
+    "rank": 0.8847614130263552,
+    "cross_plcc": 0.9045081596130725
+  },
+  {
+    "architecture": "both",
+    "weight": 0.75,
+    "penalty": 128,
+    "rank": 0.8847614130263552,
+    "cross_plcc": 0.9043457862395626
+  },
+  {
+    "architecture": "both",
+    "weight": 1.0,
+    "penalty": null,
+    "rank": 0.8831674663492257,
+    "cross_plcc": 0.9033781145148141
+  },
+  {
+    "architecture": "both",
+    "weight": 1.0,
+    "penalty": 8,
+    "rank": 0.8831674663492257,
+    "cross_plcc": 0.9032826123558161
+  },
+  {
+    "architecture": "both",
+    "weight": 1.0,
+    "penalty": 32,
+    "rank": 0.8831674663492257,
+    "cross_plcc": 0.9034320614494492
+  },
+  {
+    "architecture": "both",
+    "weight": 1.0,
+    "penalty": 128,
+    "rank": 0.8831674663492257,
+    "cross_plcc": 0.9032901027741483
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "source": {
+    "d3_run.py": "9ef4c150047fcb017a9536d59be9b88bd4087e52dffaa0f92d9992402d0122c0",
+    "d3_choose.py": "a564a3237d561b1cb0ad600c7a748f8753dc0deb1c84b3d75e0d4241267057e2",
+    "d3_extract.py": "d06c62c50b141c76b134634e7b4db74da61c6964495e0de1118d90d0e34a417a",
+    "d3_protocol.json": "6b17b470f607d7d8b15377b6507905147b03cffcf55c8d5283a6b2c3a7f4100e",
+    "own_model.py": "e26f8679d217a4838340e0bd894a07e3a580d6664580cd1434c90ab75c480e93",
+    "own_eval.py": "633098d379d2d570e11eb6fb8e35dd36ce359c0b6fcae8b4c71be9f54ac1e998",
+    "extract_hr.py": "82c2588666e7d2f993b8f01c2e0ca93035db42763659f228d4ad545ef108b2b3",
+    "giant_features.py": "b6bf12c7684c96779193bf1535d0c8f0db83137472f6d01edc8f8634c3e1b241",
+    "train.csv": "b6dc7e645a6a0305ac8884f83a445027b5f96cd4056e5f4299c62dc4e6fb24c1",
+    "valid.csv": "06cd9e38fbfe363e1d8f7df65f7c515bb9aec39f1bb2de8bd708df6ef8256d57"
+  },
+  "signature": "61e28250ca5753c0bbb8bf76f7a1eb026a481a74a9b75e51b31b7e1d7c49e479",
+  "gpu": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0"
+}

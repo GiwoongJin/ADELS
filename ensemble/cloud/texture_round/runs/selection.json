@@ -1,0 +1,54 @@
+{
+  "primary": {
+    "architecture": "full",
+    "weight": 0.625,
+    "penalty": null,
+    "rank": 0.8881116315381447,
+    "cross_plcc": 0.9066492368008692,
+    "curve": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "control": {
+    "architecture": "prior_control",
+    "weight": 0.0,
+    "penalty": 32,
+    "rank": 0.8863176504492073,
+    "cross_plcc": 0.9050905909947875,
+    "curve": [
+      1.3775189628739308,
+      0.9995476696351329,
+      0.9663532690043927,
+      0.9377605516554919,
+      0.7927985757334095,
+      0.8540169121233293,
+      1.0465759422809398,
+      0.8979184045013334,
+      0.9787065467553632,
+      1.0
+    ]
+  },
+  "baseline_rank": 0.8863176504492073,
+  "feasible": true,
+  "eligible": true,
+  "old_selection": "438212c1056f9e48872900709c72fd74c818b08b42b4a183baba91eaa7ca3562",
+  "weights": {
+    "full-4217.pt": "a8af07e0c0eead84ce7833c27a5f2140cd9ce3bb7ad604a712f8181a2ad50efb",
+    "full-137.pt": "5d23f2a4e48bc7c2007da1f9beecfe5cdad44e07985190c545e02efd536a24d9",
+    "compact-137.pt": "42547e11a7b6763af1f6190987277d1e8e5bdfce7090a1d2fb498a07992689e8",
+    "compact-42.pt": "5acfcde77acf263b4194af01258c4e13fa62e6c7edb54d0c216b9465ea188623",
+    "stats-texture.pt": "efddc0f95ec61debfe349b4209067d4ed782c8efa5cfb92fb7c492150b03099e",
+    "compact-4217.pt": "e70415eaaf8845acc1be7f23ede8f3ce663a077845bc4fe653cc1fdd002b2ce8",
+    "full-42.pt": "3c620fb1dec227b35b853b4df3e4046129c802deb40452808390f65c3c03bc62"
+  },
+  "source_signature": "5df2be72210d46e6e554b3fa5c35e77f4bf1c4a4f39f6fd3bd2c527b27c5079e"
+}

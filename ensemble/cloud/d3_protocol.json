@@ -1,0 +1,13 @@
+{
+  "data": "Official APDDv2 train/valid/test. Train on expert score, available attributes and training style. Image-only inference. Previous test has been observed. No PSD or ArtQuant supervision or predictions.",
+  "encoder": "Frozen timm DINOv3 ViT-H+/16 LVD1689M, revision dd0addc09788111fa893d24799a44744ba022eee; 448px, original aspect ratio, no crops or color augmentation.",
+  "variants": {"five":["sig","dino","giant","pe","v3"], "pair":["pe","v3"]},
+  "seeds": [42,137,4217],
+  "epochs": 20,
+  "weights_new": [0.0625,0.125,0.25,0.375,0.5,0.75,1.0],
+  "calibration_penalty": [null,8,32,128],
+  "calibration": "Increasing piecewise-linear curves anchored at integer scores 1 through 10 with edge extrapolation and minimum slope 0.15. Choose calibration on five out-of-fold validation predictions (shuffled, fixed seed 1801), then refit one curve on the full validation split. Strict monotonicity preserves rankings of its input. No test-time fitting.",
+  "selection": "For each head retain epoch maximizing mean of validation SROCC and PLCC. Average the three seeds; consider each trained architecture and their equal mean. Combine with the prior independent four_control image scorer at listed weights. Among candidates with raw validation SROCC at least the original validation SROCC choose highest out-of-fold PLCC, ties first listed. If no feasible candidate, record no validated upgrade and use maximum validation SROCC for the explicitly exploratory test. Include separately locked calibration-only prior model as a rank-preserving control. Never choose between these using test.",
+  "targets": {"prior_test_srocc":0.8837523030858803,"published_psd_plcc":0.908,"clear_published_rounding":0.9085},
+  "uncertainty": "5,000 paired image bootstrap resamples stratified by official style vs previous own scorer, seed 42. No paired PSD prediction file. Primary assessment all 1,002, secondary pre-existing overlap-clean 920."
+}
