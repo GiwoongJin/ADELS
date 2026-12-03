@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/adels-logo.png" alt="A DELS logo" width="420"></p>
+
 # ADELS
 
 Code, trained components and per-item predictions for two aesthetic scorers built on frozen vision encoders, evaluated on the APDDv2 test split and the Visual Aesthetic Benchmark (VAB).
