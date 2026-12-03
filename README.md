@@ -2,6 +2,8 @@
 
 # ADELS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24779682.svg)](https://doi.org/10.5281/zenodo.24779682)
+
 Code, trained components and per-item predictions for two aesthetic scorers built on frozen vision encoders, evaluated on the APDDv2 test split and the Visual Aesthetic Benchmark (VAB).
 
 - **Kernel scorer**: a frozen DINOv2-B/14 with kernel ridge regression, fitted to the total scores of the 8,019 APDDv2 training images. This is the scorer used on VAB.
@@ -57,7 +59,7 @@ The descriptor, kernel parameter and ridge penalty were chosen by APDDv2 validat
 
 ## Setup
 
-Weights are in the [v1.0.0 release](https://github.com/GiwoongJin/ADELS/releases/tag/v1.0.0) (checksums in `SHA256SUMS.txt`) and on [Hugging Face](https://huggingface.co/GiwoongJin/ADELS). Put `dinov2-base.onnx` and `kernel_head.npz` next to `scorer.py`.
+Weights are in the [v1.1.0 release](https://github.com/GiwoongJin/ADELS/releases/tag/v1.1.0) (checksums in `SHA256SUMS.txt`) and on [Hugging Face](https://huggingface.co/GiwoongJin/ADELS). Put `dinov2-base.onnx` and `kernel_head.npz` next to `scorer.py`.
 
 ```
 pip install -r requirements.txt

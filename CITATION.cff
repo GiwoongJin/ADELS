@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these weights, please cite it as below."
 title: "ADELS: code, trained components and predictions for aesthetic assessment on APDDv2 and VAB"
 type: software
+doi: 10.5281/zenodo.24779682
 authors:
   - family-names: Jin
     given-names: Giwoong
