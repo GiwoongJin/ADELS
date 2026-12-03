@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these weights, please cite it as below."
+title: "Frozen Vision Encoders for Aesthetic Assessment: Results on APDDv2 and the Visual Aesthetic Benchmark"
+type: software
+authors:
+  - family-names: Jin
+    given-names: Giwoong
+abstract: >-
+  Code, weights and predictions for a frozen DINOv2-B/14 kernel ridge
+  regression scorer and a 6-encoder ensemble for image aesthetic assessment,
+  evaluated on the APDDv2 official test split and the Visual Aesthetic
+  Benchmark (VAB).
+repository-code: "https://github.com/GiwoongJin/ADELS"
+url: "https://huggingface.co/GiwoongJin/ADELS"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-02"
+keywords:
+  - image aesthetic assessment
+  - painting aesthetics
+  - APDDv2
+  - Visual Aesthetic Benchmark
+  - DINOv2
+  - kernel ridge regression
